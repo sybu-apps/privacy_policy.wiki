@@ -1,6 +1,12 @@
+1. Give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease! (Al Qur\'an 4:4)
+
+1. The Prophet Muhammed (Sal) Said: The marriage which is blessed with the greatest amount of Barakah (blessings) is that marriage wherein the least expense is incurred. (Ahmed - 23388)
+
 1. This is fully free matrimony App for Islam people.
 
 1. Login with facebook and google is only for tracking your records across any device. 
+
+1. Signing via Google or Facebook does not share any of your information publicly. Let\'s make sure everything is safe.
 
 1. Women are not recommended to upload your photos.
 
